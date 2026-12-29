@@ -1,0 +1,62 @@
+[
+  {
+    "users": 1,
+    "ok": 12,
+    "rejected": 0,
+    "failed": 0,
+    "tokens_per_s": 80.3,
+    "ttft_p50_ms": 49.2,
+    "ttft_p95_ms": 65.6,
+    "tpot_p50_ms": 11.4,
+    "total_p50_ms": 765.4,
+    "total_p95_ms": 815.7
+  },
+  {
+    "users": 2,
+    "ok": 20,
+    "rejected": 0,
+    "failed": 0,
+    "tokens_per_s": 140.2,
+    "ttft_p50_ms": 67.3,
+    "ttft_p95_ms": 113.0,
+    "tpot_p50_ms": 12.9,
+    "total_p50_ms": 878.1,
+    "total_p95_ms": 928.8
+  },
+  {
+    "users": 4,
+    "ok": 33,
+    "rejected": 0,
+    "failed": 0,
+    "tokens_per_s": 189.3,
+    "ttft_p50_ms": 94.5,
+    "ttft_p95_ms": 207.1,
+    "tpot_p50_ms": 17.7,
+    "total_p50_ms": 1209.4,
+    "total_p95_ms": 1357.8
+  },
+  {
+    "users": 8,
+    "ok": 37,
+    "rejected": 0,
+    "failed": 0,
+    "tokens_per_s": 202.4,
+    "ttft_p50_ms": 1095.0,
+    "ttft_p95_ms": 1326.4,
+    "tpot_p50_ms": 17.2,
+    "total_p50_ms": 2023.9,
+    "total_p95_ms": 2544.9
+  },
+  {
+    "users": 32,
+    "ok": 51,
+    "rejected": 84,
+    "failed": 0,
+    "tokens_per_s": 188.6,
+    "ttft_p50_ms": 3580.9,
+    "ttft_p95_ms": 4362.7,
+    "tpot_p50_ms": 18.0,
+    "total_p50_ms": 4401.0,
+    "total_p95_ms": 5378.4
+  }
+]
